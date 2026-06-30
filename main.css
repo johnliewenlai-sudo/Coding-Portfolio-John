@@ -1,0 +1,40 @@
+#top-header {
+    color: aqua;
+    background-color: azure;
+    text-align: center;
+}
+
+nav {
+    background-color: aquamarine;
+}
+
+#nav-logo {
+    width: 70px;
+}
+
+.main-table {
+    width: 90%;
+    color: azure;
+    text-align: center;
+    font-family:'Courier New', Courier, monospace;
+    font-size: 24px;
+    margin: auto;
+    background-color: black;
+}
+.main-table thead {
+    background-color: darkblue;
+}
+.table-row {
+    background-color: cadetblue;
+}
+
+.row {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 50px;
+}
+.box {
+    background-color: bisque;
+    border: 1px solid black;
+}
